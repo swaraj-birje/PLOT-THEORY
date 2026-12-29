@@ -1,7 +1,7 @@
 """TF-IDF vs transformer retrieval, evaluated with Precision@5.
 
-python compare.py pool    -> writes evaluation.csv; fill 'relevant' with 1 or 0
-python compare.py score   -> prints Precision@5
+python evaluation.py pool    -> writes evaluation.csv; fill 'relevant' with 1 or 0
+python evaluation.py score   -> prints Precision@5
 """
 import sys
 
