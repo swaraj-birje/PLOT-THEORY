@@ -107,4 +107,4 @@ The transformer performed better overall, with the largest gains on broad and am
 - The transformer can return articles on the right topic that miss the exact detail asked for.
 - Results are always returned by the transformer, even when nothing is relevant.
 - The evaluation uses only 18 queries with binary labels, and the queries were revised after pilot rounds.
-- Precision@5 ignores ranking order and relevant articles that neither method retrieved.s
+- Precision@5 ignores ranking order and relevant articles that neither method retrieved.
