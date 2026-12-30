@@ -1,0 +1,8 @@
+numpy
+pandas
+torch
+transformers
+nltk
+streamlit
+matplotlib
+ipykernel
